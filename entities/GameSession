@@ -1,0 +1,60 @@
+{
+  "name": "GameSession",
+  "type": "object",
+  "properties": {
+    "route_id": {
+      "type": "string",
+      "description": "Reference to the game route"
+    },
+    "player_email": {
+      "type": "string",
+      "description": "Player's email"
+    },
+    "player_name": {
+      "type": "string",
+      "description": "Display name"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "completed",
+        "abandoned"
+      ],
+      "default": "active"
+    },
+    "current_waypoint_index": {
+      "type": "number",
+      "default": 0,
+      "description": "Current waypoint the player is on"
+    },
+    "total_score": {
+      "type": "number",
+      "default": 0
+    },
+    "started_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "completed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "total_time_seconds": {
+      "type": "number",
+      "description": "Total time to complete"
+    },
+    "hints_used": {
+      "type": "number",
+      "default": 0
+    },
+    "wrong_answers": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "route_id",
+    "player_email"
+  ]
+}

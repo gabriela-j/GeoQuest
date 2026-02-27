@@ -1,0 +1,61 @@
+{
+  "name": "WaypointCompletion",
+  "type": "object",
+  "properties": {
+    "session_id": {
+      "type": "string",
+      "description": "Reference to the game session"
+    },
+    "waypoint_id": {
+      "type": "string",
+      "description": "Reference to the waypoint"
+    },
+    "player_email": {
+      "type": "string"
+    },
+    "arrived_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "completed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "answer_given": {
+      "type": "string"
+    },
+    "is_correct": {
+      "type": "boolean"
+    },
+    "attempts": {
+      "type": "number",
+      "default": 1
+    },
+    "hint_used": {
+      "type": "boolean",
+      "default": false
+    },
+    "points_earned": {
+      "type": "number",
+      "default": 0
+    },
+    "bonus_earned": {
+      "type": "boolean",
+      "default": false
+    },
+    "gps_latitude": {
+      "type": "number"
+    },
+    "gps_longitude": {
+      "type": "number"
+    },
+    "time_to_answer_seconds": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "session_id",
+    "waypoint_id",
+    "player_email"
+  ]
+}

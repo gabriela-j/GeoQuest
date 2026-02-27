@@ -1,0 +1,81 @@
+{
+  "name": "Waypoint",
+  "type": "object",
+  "properties": {
+    "route_id": {
+      "type": "string",
+      "description": "Reference to the parent route"
+    },
+    "order_index": {
+      "type": "number",
+      "description": "Order of this waypoint in the route"
+    },
+    "name": {
+      "type": "string",
+      "description": "Location name"
+    },
+    "latitude": {
+      "type": "number",
+      "description": "GPS latitude"
+    },
+    "longitude": {
+      "type": "number",
+      "description": "GPS longitude"
+    },
+    "geofence_radius_meters": {
+      "type": "number",
+      "default": 15,
+      "description": "Radius in meters to trigger the waypoint"
+    },
+    "riddle_text": {
+      "type": "string",
+      "description": "The riddle question"
+    },
+    "riddle_hint": {
+      "type": "string",
+      "description": "Optional hint for the riddle"
+    },
+    "correct_answer": {
+      "type": "string",
+      "description": "The correct answer (case-insensitive)"
+    },
+    "alternative_answers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Alternative accepted answers"
+    },
+    "location_description": {
+      "type": "string",
+      "description": "Audio description of the location for accessibility"
+    },
+    "points": {
+      "type": "number",
+      "default": 100,
+      "description": "Points awarded for correct answer"
+    },
+    "bonus_time_seconds": {
+      "type": "number",
+      "description": "Time limit for bonus points"
+    },
+    "bonus_points": {
+      "type": "number",
+      "default": 50,
+      "description": "Extra points if answered within time limit"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "Image of the location"
+    }
+  },
+  "required": [
+    "route_id",
+    "order_index",
+    "name",
+    "latitude",
+    "longitude",
+    "riddle_text",
+    "correct_answer"
+  ]
+}

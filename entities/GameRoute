@@ -1,0 +1,55 @@
+{
+  "name": "GameRoute",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Name of the game route"
+    },
+    "description": {
+      "type": "string",
+      "description": "Description of the route and theme"
+    },
+    "city": {
+      "type": "string",
+      "description": "City where the route is located"
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": [
+        "easy",
+        "medium",
+        "hard"
+      ],
+      "default": "medium"
+    },
+    "estimated_duration_minutes": {
+      "type": "number",
+      "description": "Estimated time to complete in minutes"
+    },
+    "distance_km": {
+      "type": "number",
+      "description": "Total walking distance in kilometers"
+    },
+    "cover_image_url": {
+      "type": "string",
+      "description": "Cover image for the route"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true
+    },
+    "total_points": {
+      "type": "number",
+      "description": "Maximum points available"
+    },
+    "waypoint_count": {
+      "type": "number",
+      "description": "Number of waypoints in route"
+    }
+  },
+  "required": [
+    "title",
+    "city"
+  ]
+}
